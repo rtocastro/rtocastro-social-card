@@ -16,9 +16,9 @@ const links = [
   },
   {
     label: 'Geek-E-Garments',
-    subtitle: 'Etsy Shop',
-    href: 'https://www.etsy.com/shop/GeekEGarments',
-    icon: '🐱',
+    subtitle: 'Printify Shop',
+    href: 'https://geek-e-garments.printify.me/',
+    icon: '🐈',
   },
   {
     label: "R'To",
@@ -75,7 +75,7 @@ function App() {
           <div className="profile-copy">
             <span className="eyebrow">FRESH FROM THE INTERNET</span>
             <h1>RToCastro</h1>
-            <p>Just chippin' away 🥔</p>
+            <p>Extra Crisp 🥔</p>
           </div>
         </section>
 
