@@ -18,8 +18,8 @@ const links = [
   },
   {
     label: 'Geek-E-Garments',
-    subtitle: 'Etsy Shop',
-    href: 'https://www.etsy.com/shop/GeekEGarments',
+    subtitle: 'Printify Shop',
+    href: 'https://geek-e-garments.printify.me/',
     icon: '🐱',
   },
   {
